@@ -1,0 +1,59 @@
+{
+  "folders": [
+    {
+      "path": "HireTest-AI"
+    }
+  ],
+  "settings": {
+    "python.pythonPath": "${workspaceFolder}/backend/.venv/bin/python",
+    "terminal.integrated.shell.windows": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+    "files.exclude": {
+      "**/__pycache__": true,
+      "**/*.pyc": true,
+      "**/node_modules": true,
+      "**/.git": true
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "ms-python.python",
+      "ms-azuretools.vscode-docker",
+      "dbaeumer.vscode-eslint",
+      "esbenp.prettier-vscode",
+      "github.vscode-pull-request-github",
+      "eamodio.gitlens",
+      "ms-vscode.cpptools"
+    ]
+  },
+  "launch": {
+    "configurations": [],
+    "compounds": []
+  },
+  "tasks": {
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "Docker Compose Up",
+        "type": "shell",
+        "command": "docker compose up --build",
+        "problemMatcher": [],
+        "group": "build",
+        "presentation": {
+          "reveal": "always",
+          "panel": "dedicated"
+        }
+      },
+      {
+        "label": "Docker Compose Down",
+        "type": "shell",
+        "command": "docker compose down",
+        "problemMatcher": [],
+        "group": "none",
+        "presentation": {
+          "reveal": "always",
+          "panel": "dedicated"
+        }
+      }
+    ]
+  }
+}
